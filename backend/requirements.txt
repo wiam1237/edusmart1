@@ -1,0 +1,27 @@
+# API — Python 3.12, wheels disponibles sur macOS ARM64 et Windows AMD64.
+fastapi==0.164.0
+uvicorn[standard]==0.54.0
+pydantic-settings==2.16.3
+SQLAlchemy==2.1.9
+psycopg[binary]==3.3.9
+python-dotenv==1.2.4
+alembic==1.20.1
+
+# Prédiction : mêmes versions que requirements.txt à la racine (le modèle sauvegardé refuse
+# une autre version de scikit-learn). joblib : version qui a écrit models/modele_final.joblib.
+# shap : explication de chaque prédiction (TreeSHAP), même version que requirements.txt à la racine.
+scikit-learn==1.9.1
+pandas==3.1.1
+numpy==2.5.5
+joblib==1.6.0
+shap==0.54.1
+
+# Authentification : hachage argon2, jetons JWT, emails, formulaire OAuth2 de connexion.
+pwdlib[argon2]==0.4.2
+PyJWT==2.15.1
+email-validator==2.4.0
+python-multipart==0.0.34
+
+# Tests (installés avec l'API pour que les deux postes lancent pytest sans fichier supplémentaire).
+httpx2==2.16.2
+pytest==9.2.0
