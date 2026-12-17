@@ -445,16 +445,4 @@ Six variables entrent dans le modèle : moyenne du semestre précédent, crédit
 heures d'étude et heures de réseaux sociaux. Le niveau d'anglais reste dans le fichier de l'enquête
 mais n'est plus utilisé (`VARIABLES_EXCLUES`, dans `src/data_processing/contract.py`).
 
-**À dire honnêtement :**
 
-- la note du semestre précédent pèse environ 60 % du modèle, les heures d'étude environ 4 %. Sans cette
-  note, le R² tombe sous 0,1 : dans cette enquête, les habitudes seules prédisent très peu ;
-- les conseils viennent donc de règles de bonne pratique, sans gain de points annoncé ;
-- le sens de l'étude et des réseaux sociaux est fixé à l'entraînement (`CONTRAINTES_MONOTONES`).
-
-## Ce qui reste à faire
-
-- Brancher un vrai LLM sur l'assistant (`LanguageModelProvider`, dans
-  `backend/app/services/assistant/provider.py`). Aujourd'hui, les réponses sont composées par des
-  modèles de phrases à partir des résultats stockés.
-- Envoyer le lien de réinitialisation du mot de passe par email en production.
